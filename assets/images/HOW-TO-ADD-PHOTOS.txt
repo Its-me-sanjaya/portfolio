@@ -1,0 +1,4 @@
+Save your pictures in this folder with these exact names (lowercase):
+photo.jpg (profile photo)
+gallery-1.jpg to gallery-6.jpg (gallery)
+Then refresh the page.

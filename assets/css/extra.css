@@ -1,0 +1,22 @@
+a.navbar-link{display:block}
+.tool{position:fixed;right:15px;bottom:80px;z-index:6;background:var(--eerie-black-2);border:1px solid var(--jet);color:var(--orange-yellow-crayola);border-radius:12px;padding:12px;font-size:20px}
+@media(min-width:1024px){.tool{bottom:20px}}
+:root.light{--smoky-black:#eef0f4;--eerie-black-1:#f4f5f7;--eerie-black-2:#fff;--onyx:#e6e8ec;--jet:#dde0e6;--white-1:#222;--white-2:#1c1c1c;--light-gray:#444;--light-gray-70:#555;--bg-gradient-onyx:linear-gradient(135deg,#fff,#eef0f4);--bg-gradient-jet:#fff;--border-gradient-onyx:linear-gradient(135deg,#d8dbe2,#eef0f4)}
+.light .navbar{background:#ffffffd9}
+.ph{aspect-ratio:16/11;display:grid;place-items:center;width:100%;background:var(--bg-gradient-onyx);border-radius:16px;font-size:36px;color:var(--orange-yellow-crayola)}
+.ph img{width:100%;height:100%;object-fit:cover;border-radius:16px}
+.project-item button{width:100%;text-align:left}
+dialog{margin:auto;border:1px solid var(--jet);border-radius:16px;background:var(--eerie-black-2);color:var(--white-2);padding:20px;width:min(90vw,700px)}
+dialog::backdrop{background:#000c}
+dialog button{color:var(--orange-yellow-crayola);margin-top:10px}
+.pubs li{color:var(--light-gray);margin-bottom:15px;list-style:disc;margin-left:18px}
+.pubs a{display:inline;color:var(--orange-yellow-crayola)}
+.about-text h3,main h3.h3{margin:20px 0 12px}
+@media(max-width:767px){main{margin-bottom:120px}.tool{bottom:130px}}
+@media(min-width:768px){.navbar{position:static;width:100%;margin-bottom:25px;border-radius:20px}.navbar-list{justify-content:center;padding:0 10px}}
+.slot{position:relative;display:grid;place-items:center;align-content:center;text-align:center;overflow:hidden;border:2px dashed var(--orange-yellow-crayola);border-radius:16px;background:var(--bg-gradient-onyx);color:var(--light-gray);font-size:13px;line-height:1.5;padding:6px}
+.slot b{color:var(--orange-yellow-crayola)}
+.slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sidebar .slot{width:150px;height:150px;flex:none}
+@media(max-width:580px){.sidebar .slot{width:96px;height:96px;font-size:10px}}
+@media(min-width:1250px){.sidebar .slot{margin-inline:auto}}
